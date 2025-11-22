@@ -1,8 +1,8 @@
-.. zephyr:code-sample:: can-babbling
+.. zephyr:code-sample:: CAN_Interface
    :name: Controller Area Network (CAN) babbling node
    :relevant-api: can_interface
 
-   Simulate a babbling CAN node.
+   Sending the CAN message from ESP32
 
 Overview
 ********
