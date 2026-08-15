@@ -1,0 +1,6 @@
+west:
+  command: d:\Zephyr_Projects\.venv\Scripts\west build -b stm32f4_disco d:\Zephyr_Projects\Machine_node
+    -p --build-dir d:\Zephyr_Projects\Machine_node\build\stm32f4_disco -- -DBOARD_ROOT=d:\Zephyr_Projects\external\zephyr
+    -DCONFIG_DEBUG_OPTIMIZATIONS=y -DCONFIG_DEBUG_THREAD_INFO=y
+  topdir: d:\Zephyr_Projects
+  version: 1.3.0

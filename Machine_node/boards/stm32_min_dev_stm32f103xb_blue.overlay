@@ -1,0 +1,40 @@
+
+
+/ {
+	model = "STM32 Minimum Development Board (Blue)";
+	compatible = "stm32_min_dev_blue", "st,stm32f103c8";
+
+	aliases {
+		outled = &led13;
+		uart1 = &usart1;
+	};
+
+
+	soc {
+
+		usart1: serial@40013800 {
+			compatible = "st,stm32-usart", "st,stm32-uart";
+			reg = < 0x40013800 0x400 >;
+			clocks = < &rcc 0x18 0x4000 >;
+			resets = < &rctl 0x18e >;
+			interrupts = < 0x25 0x0 >;
+			status = "okay";
+			pinctrl-0 = < &usart1_tx_pa9 &usart1_rx_pa10 >;
+			current-speed = < 0x1c200 >;
+			pinctrl-names = "default";
+			};
+
+	};
+
+
+	leds {
+		led13: led {
+			gpios = <&gpioc 13 GPIO_ACTIVE_LOW>;
+		};
+	};
+
+};
+
+
+
+

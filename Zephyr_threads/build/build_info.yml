@@ -1,0 +1,50 @@
+cmake:
+  application:
+    configuration-dir: D:/Zephyr_Projects/Zephyr_threads
+    source-dir: D:/Zephyr_Projects/Zephyr_threads
+  board:
+    name: esp32_devkitc_wroom
+    qualifiers: esp32/procpu
+    revision: 
+  devicetree:
+    bindings-dirs:
+     - D:/Zephyr_Projects/external/zephyr/dts/bindings
+    files:
+     - D:/Zephyr_Projects/external/zephyr/boards/espressif/esp32_devkitc_wroom/esp32_devkitc_wroom_procpu.dts
+    include-dirs:
+     - D:/Zephyr_Projects/external/modules/hal/atmel/include
+     - D:/Zephyr_Projects/external/modules/hal/gigadevice/include
+     - D:/Zephyr_Projects/external/modules/hal/microchip/dts
+     - D:/Zephyr_Projects/external/modules/hal/nuvoton/dts
+     - D:/Zephyr_Projects/external/modules/hal/nxp/dts
+     - D:/Zephyr_Projects/external/modules/hal/stm32/dts
+     - D:/Zephyr_Projects/external/zephyr/include
+     - D:/Zephyr_Projects/external/zephyr/include/zephyr
+     - D:/Zephyr_Projects/external/zephyr/dts/common
+     - D:/Zephyr_Projects/external/zephyr/dts/x86
+     - D:/Zephyr_Projects/external/zephyr/dts/xtensa
+     - D:/Zephyr_Projects/external/zephyr/dts/sparc
+     - D:/Zephyr_Projects/external/zephyr/dts/riscv
+     - D:/Zephyr_Projects/external/zephyr/dts/posix
+     - D:/Zephyr_Projects/external/zephyr/dts/nios2
+     - D:/Zephyr_Projects/external/zephyr/dts/arm64
+     - D:/Zephyr_Projects/external/zephyr/dts/arm
+     - D:/Zephyr_Projects/external/zephyr/dts/arc
+     - D:/Zephyr_Projects/external/zephyr/dts
+  kconfig:
+    files:
+     - D:/Zephyr_Projects/external/zephyr/boards/espressif/esp32_devkitc_wroom/esp32_devkitc_wroom_procpu_defconfig
+     - D:/Zephyr_Projects/Zephyr_threads/prj.conf
+    user-files:
+     - D:/Zephyr_Projects/Zephyr_threads/prj.conf
+  toolchain:
+    name: zephyr
+    path: C:/Users/User/.zephyr_ide/toolchains/zephyr-sdk-0.17.0
+  zephyr:
+    version: 4.0.0
+    zephyr-base: D:/Zephyr_Projects/external/zephyr
+version: 0.1.0
+west:
+  command: d:\Zephyr_Projects\.venv\Scripts\west build -b esp32_devkitc_wroom
+  topdir: D:\Zephyr_Projects
+  version: 1.3.0
