@@ -10,7 +10,7 @@ ELF Header:
   Version:                           0x1
   Entry point address:               0x4037e674
   Start of program headers:          52 (bytes into file)
-  Start of section headers:          3327788 (bytes into file)
+  Start of section headers:          3327844 (bytes into file)
   Flags:                             0x300
   Size of this header:               52 (bytes)
   Size of program headers:           32 (bytes)
@@ -22,18 +22,18 @@ ELF Header:
 Section Headers:
   [Nr] Name              Type            Addr     Off    Size   ES Flg Lk Inf Al
   [ 0]                   NULL            00000000 000000 000000 00      0   0  0
-  [ 1] .rtc.text         PROGBITS        600fe000 044b64 000000 00   W  0   0  1
-  [ 2] .rtc.force_fast   PROGBITS        600fe000 044b64 000000 00   W  0   0  1
-  [ 3] .rtc.data         PROGBITS        50000000 044b64 000000 00   W  0   0  1
-  [ 4] .rtc_noinit       PROGBITS        50000000 044b64 000000 00   W  0   0  1
-  [ 5] .rtc.force_slow   PROGBITS        50000000 044b64 000000 00   W  0   0  1
+  [ 1] .rtc.text         PROGBITS        600fe000 044b88 000000 00   W  0   0  1
+  [ 2] .rtc.force_fast   PROGBITS        600fe000 044b88 000000 00   W  0   0  1
+  [ 3] .rtc.data         PROGBITS        50000000 044b88 000000 00   W  0   0  1
+  [ 4] .rtc_noinit       PROGBITS        50000000 044b88 000000 00   W  0   0  1
+  [ 5] .rtc.force_slow   PROGBITS        50000000 044b88 000000 00   W  0   0  1
   [ 6] .iram0.vectors    PROGBITS        40374000 000194 000400 00  AX  0   0  4
   [ 7] .iram0.text       PROGBITS        40374400 000594 00f074 00  AX  0   0  4
   [ 8] .loader.text      PROGBITS        40383474 00f608 000810 00  AX  0   0  4
   [ 9] .iram0.text_end   NOBITS          40383c84 012718 000010 00  WA  0   0  1
-  [10] .iram0.data       PROGBITS        40383c94 044b64 000000 00   W  0   0  1
-  [11] .iram0.bss        PROGBITS        40383c94 044b64 000000 00   W  0   0  1
-  [12] .dram0.dummy      NOBITS          3fc88000 044b64 00bca0 00  WA  0   0  1
+  [10] .iram0.data       PROGBITS        40383c94 044b88 000000 00   W  0   0  1
+  [11] .iram0.bss        PROGBITS        40383c94 044b88 000000 00   W  0   0  1
+  [12] .dram0.dummy      NOBITS          3fc88000 044b88 00bca0 00  WA  0   0  1
   [13] .dram0.data       PROGBITS        3fc93ca0 00fe18 002900 00  WA  0   0  8
   [14] .loader.data      PROGBITS        3fc965a0 012718 00018c 00   A  0   0  4
   [15] sw_isr_table      PROGBITS        3fc9672c 0128a4 000100 00  WA  0   0  4
@@ -46,36 +46,36 @@ Section Headers:
   [22] net_buf_pool_area PROGBITS        3fc968e4 012a5c 0000fc 00  WA  0   0  4
   [23] .dram0.noinit     NOBITS          3fc969e0 012b60 00c4fc 00  WA  0   0 16
   [24] .dram0.bss        NOBITS          3fca2ee0 012b60 002270 00  WA  0   0 16
-  [25] .flash.text       PROGBITS        42000000 012b60 0256aa 00  AX  0   0 16
+  [25] .flash.text       PROGBITS        42000000 012b60 0256ba 00  AX  0   0 16
   [26] .flash.text_dummy NOBITS          000129c4 012b58 00d63c 00  WA  0   0  1
-  [27] .flash.rodat[...] NOBITS          3c000000 044b64 030000 00  WA  0   0  1
-  [28] .flash.rodata     PROGBITS        3c030000 040000 004994 00   A  0   0 65536
-  [29] .flash.rodata_end PROGBITS        3c034b70 044b70 000000 00   W  0   0 16
-  [30] initlevel         PROGBITS        3c034994 044994 000080 00   A  0   0  4
-  [31] device_area       PROGBITS        3c034a14 044a14 0000a8 00   A  0   0  4
-  [32] entropy_driv[...] PROGBITS        3c034abc 044abc 000008 00   A  0   0  4
-  [33] gpio_driver_[...] PROGBITS        3c034ac4 044ac4 000024 00   A  0   0  4
-  [34] bt_hci_drive[...] PROGBITS        3c034ae8 044ae8 00000c 00   A  0   0  4
-  [35] clock_contro[...] PROGBITS        3c034af4 044af4 00001c 00   A  0   0  4
-  [36] uart_driver_[...] PROGBITS        3c034b10 044b10 000014 00   A  0   0  4
-  [37] bt_l2cap_fix[...] PROGBITS        3c034b24 044b24 000018 00   A  0   0  4
-  [38] bt_conn_cb_area   PROGBITS        3c034b3c 044b3c 000018 00   A  0   0  4
-  [39] bt_gatt_serv[...] PROGBITS        3c034b54 044b54 000010 00   A  0   0  4
-  [40] .comment          PROGBITS        00000000 044b70 000081 01  MS  0   0  1
-  [41] .debug_aranges    PROGBITS        00000000 044bf8 004a40 00      0   0  8
-  [42] .debug_info       PROGBITS        00000000 049638 11f6be 00      0   0  1
-  [43] .debug_abbrev     PROGBITS        00000000 168cf6 02318f 00      0   0  1
-  [44] .debug_line       PROGBITS        00000000 18be85 0ac1aa 00      0   0  1
-  [45] .debug_frame      PROGBITS        00000000 238030 00b848 00      0   0  4
-  [46] .debug_str        PROGBITS        00000000 243878 02f1fe 01  MS  0   0  1
-  [47] .debug_loc        PROGBITS        00000000 272a76 0522f5 00      0   0  1
-  [48] .debug_ranges     PROGBITS        00000000 2c4d70 00ba08 00      0   0  8
-  [49] .xtensa.info      NOTE            00000000 2d0778 000038 00      0   0  1
-  [50] .xt.prop          PROGBITS        00000000 2d07b0 02829c 00      0   0  1
-  [51] .xt.lit           PROGBITS        00000000 2f8a4c 001918 00      0   0  1
-  [52] .symtab           SYMTAB          00000000 2fa364 015b20 10     53 1193  4
-  [53] .strtab           STRTAB          00000000 30fe84 01c5a1 00      0   0  1
-  [54] .shstrtab         STRTAB          00000000 32c425 000307 00      0   0  1
+  [27] .flash.rodat[...] NOBITS          3c000000 044b88 030000 00  WA  0   0  1
+  [28] .flash.rodata     PROGBITS        3c030000 040000 0049b8 00   A  0   0 65536
+  [29] .flash.rodata_end PROGBITS        3c034b90 044b90 000000 00   W  0   0 16
+  [30] initlevel         PROGBITS        3c0349b8 0449b8 000080 00   A  0   0  4
+  [31] device_area       PROGBITS        3c034a38 044a38 0000a8 00   A  0   0  4
+  [32] entropy_driv[...] PROGBITS        3c034ae0 044ae0 000008 00   A  0   0  4
+  [33] gpio_driver_[...] PROGBITS        3c034ae8 044ae8 000024 00   A  0   0  4
+  [34] bt_hci_drive[...] PROGBITS        3c034b0c 044b0c 00000c 00   A  0   0  4
+  [35] clock_contro[...] PROGBITS        3c034b18 044b18 00001c 00   A  0   0  4
+  [36] uart_driver_[...] PROGBITS        3c034b34 044b34 000014 00   A  0   0  4
+  [37] bt_l2cap_fix[...] PROGBITS        3c034b48 044b48 000018 00   A  0   0  4
+  [38] bt_conn_cb_area   PROGBITS        3c034b60 044b60 000018 00   A  0   0  4
+  [39] bt_gatt_serv[...] PROGBITS        3c034b78 044b78 000010 00   A  0   0  4
+  [40] .comment          PROGBITS        00000000 044b90 000081 01  MS  0   0  1
+  [41] .debug_aranges    PROGBITS        00000000 044c18 004a40 00      0   0  8
+  [42] .debug_info       PROGBITS        00000000 049658 11f6d5 00      0   0  1
+  [43] .debug_abbrev     PROGBITS        00000000 168d2d 02318f 00      0   0  1
+  [44] .debug_line       PROGBITS        00000000 18bebc 0ac1b0 00      0   0  1
+  [45] .debug_frame      PROGBITS        00000000 23806c 00b848 00      0   0  4
+  [46] .debug_str        PROGBITS        00000000 2438b4 02f1fe 01  MS  0   0  1
+  [47] .debug_loc        PROGBITS        00000000 272ab2 0522f5 00      0   0  1
+  [48] .debug_ranges     PROGBITS        00000000 2c4da8 00ba08 00      0   0  8
+  [49] .xtensa.info      NOTE            00000000 2d07b0 000038 00      0   0  1
+  [50] .xt.prop          PROGBITS        00000000 2d07e8 02829c 00      0   0  1
+  [51] .xt.lit           PROGBITS        00000000 2f8a84 001918 00      0   0  1
+  [52] .symtab           SYMTAB          00000000 2fa39c 015b20 10     53 1193  4
+  [53] .strtab           STRTAB          00000000 30febc 01c5a1 00      0   0  1
+  [54] .shstrtab         STRTAB          00000000 32c45d 000307 00      0   0  1
 Key to Flags:
   W (write), A (alloc), X (execute), M (merge), S (strings), I (info),
   L (link order), O (extra OS processing required), G (group), T (TLS),
@@ -91,8 +91,8 @@ Program Headers:
   LOAD           0x000000 0x000129c4 0x000129c4 0x00000 0x0d63c RW  0x1
   LOAD           0x000000 0x3fc969e0 0x000129c4 0x00000 0x0c4fc RW  0x10
   LOAD           0x000000 0x3fca2ee0 0x000129c4 0x00000 0x02270 RW  0x10
-  LOAD           0x012b60 0x42000000 0x00020000 0x256aa 0x256aa R E 0x10
-  LOAD           0x040000 0x3c030000 0x00050000 0x04b64 0x04b64 R   0x10000
+  LOAD           0x012b60 0x42000000 0x00020000 0x256ba 0x256ba R E 0x10
+  LOAD           0x040000 0x3c030000 0x00050000 0x04b88 0x04b88 R   0x10000
   LOAD           0x000000 0x3c000000 0x3c000000 0x00000 0x30000 RW  0x1
   LOAD           0x000000 0x3fc88000 0x3fc88000 0x00000 0x0bca0 RW  0x1
 
